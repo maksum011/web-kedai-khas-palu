@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak | Kedai Khas Palu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kontak.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER: pertahankan struktur dan class yang sama -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">♨</span>
+            <span>
+                <strong>KEDAI KHAS PALU</strong>
+                <small>Kuliner Khas Sulawesi Tengah</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="navigation">
+            <a href="index.html">Beranda</a>
+            <a href="menu.html">Menu</a>
+            <a href="profil.html">Profil</a>
+            <a href="galeri.html">Galeri</a>
+            <a href="video.html">Video</a>
+            <a href="lokasi.html">Lokasi</a>
+            <a href="kontak.html" class="active">Kontak</a>
+        </nav>
+
+        <button class="cart-button" id="openCart">
+            🛒 <span id="cartCount">0</span>
+        </button>
+    </header>
+
+    <!-- HERO -->
+    <section class="contact-hero">
+        <div class="contact-hero-content">
+            <span class="hero-label">KAMI SIAP MELAYANI ANDA</span>
+            <h1>Hubungi <span>Kami</span></h1>
+            <p>
+                Punya pertanyaan, ingin melakukan pemesanan,
+                atau ingin mengetahui lebih banyak tentang
+                Kedai Khas Palu? Kami siap membantu Anda.
+            </p>
+            <a href="#contact-content" class="contact-hero-btn">
+                Hubungi Kedai <span>→</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <main class="contact-main" id="contact-content">
+
+        <div class="contact-heading">
+            <span class="section-label">GET IN TOUCH</span>
+            <h2>Mari Terhubung dengan Kami</h2>
+            <p>
+                Kami senang bisa terhubung dengan Anda.
+                Silakan gunakan informasi kontak berikut
+                untuk menghubungi Kedai Khas Palu.
+            </p>
+        </div>
+
+        <div class="contact-layout">
+
+            <!-- INFORMASI KONTAK -->
+            <div class="contact-information">
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">⌖</div>
+                    <div>
+                        <h3>Alamat Kedai</h3>
+                        <p>
+                            Jalan Cendrawasih, Polewali,
+                            Kabupaten Polewali Mandar,
+                            Sulawesi Barat.
+                        </p>
+                        <a href="lokasi.html">Lihat lokasi kedai →</a>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">☏</div>
+                    <div>
+                        <h3>WhatsApp</h3>
+                        <p>
+                            Hubungi kami untuk informasi
+                            menu dan pemesanan.
+                        </p>
+                        <a href="#" id="whatsappLink" target="_blank">
+                            Chat melalui WhatsApp →
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-info-card">
+                    <div class="contact-icon">♡</div>
+                    <div>
+                        <h3>Kunjungi Kedai</h3>
+                        <p>
+                            Kami menantikan kedatangan Anda
+                            untuk menikmati berbagai pilihan
+                            kuliner di Kedai Khas Palu.
+                        </p>
+                        <a href="lokasi.html">Petunjuk lokasi →</a>
+                    </div>
+                </div>
+
+                <div class="contact-decoration">
+                    <span>“</span>
+                    <p>
+                        Terima kasih telah menjadi bagian
+                        dari perjalanan Kedai Khas Palu.
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- FORM KONTAK -->
+            <div class="contact-form-card">
+                <div class="form-heading">
+                    <span class="section-label">SEND US A MESSAGE</span>
+                    <h2>Kirim Pesan</h2>
+                    <p>
+                        Isi formulir berikut dan pesan Anda
+                        akan diteruskan melalui WhatsApp.
+                    </p>
+                </div>
+
+                <form id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Nama Lengkap</label>
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Masukkan nama Anda"
+                            required
+                            minlength="3">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Nomor Telepon</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Masukkan nomor telepon"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subjek Pesan</label>
+                        <select id="subject" required>
+                            <option value="">Pilih keperluan</option>
+                            <option value="Informasi Menu">Informasi Menu</option>
+                            <option value="Pemesanan">Pemesanan</option>
+                            <option value="Pertanyaan">Pertanyaan</option>
+                            <option value="Kritik dan Saran">Kritik dan Saran</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Pesan Anda</label>
+                        <textarea
+                            id="message"
+                            rows="5"
+                            placeholder="Tuliskan pesan Anda di sini..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="send-message-btn">
+                        Kirim Pesan melalui WhatsApp
+                        <span>→</span>
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- CTA -->
+    <section class="contact-cta">
+        <div>
+            <span class="section-label">KEDAI KHAS PALU</span>
+            <h2>Sudah Siap Menikmati Kuliner Kami?</h2>
+            <p>
+                Temukan berbagai pilihan menu dan rasakan
+                pengalaman kuliner bersama kami.
+            </p>
+        </div>
+        <a href="menu.html">Jelajahi Menu <span>→</span></a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="contact-footer">
+        <p>© 2026 Kedai Khas Palu. Semua Hak Dilindungi.</p>
+        <p>Kuliner Khas Sulawesi Tengah</p>
+    </footer>
+
+    <!--
+      Salin markup cart overlay dari lokasi.html atau profil.html
+      ke bagian ini agar keranjang tetap berfungsi.
+      Jangan membuat overlay baru jika sudah ada markup yang sama.
+    -->
+
+    <script src="profil.js"></script>
+    <script src="kontak.js"></script>
+
+</body>
+</html>

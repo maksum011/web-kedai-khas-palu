@@ -1,0 +1,667 @@
+
+/* ==========================================
+   KEDAI KHAS PALU - HALAMAN PROFIL
+========================================== */
+
+:root {
+    --brown: #35190f;
+    --brown-light: #59311e;
+    --orange: #c96322;
+    --cream: #fff2e4;
+    --white: #fffaf4;
+    --text: #402418;
+}
+
+body {
+    background: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+}
+
+
+/* ==========================================
+   HEADER - KONSISTEN
+========================================== */
+
+.header {
+    background: #35190f;
+}
+
+.header nav a.active {
+    color: #f5a044;
+}
+
+.header nav a.active::after {
+    background: #e77b2d;
+}
+
+
+/* ==========================================
+   HERO PROFIL
+========================================== */
+
+.profile-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+
+    gap: 45px;
+
+    max-width: 1450px;
+    margin: auto;
+
+    padding: 65px 6%;
+}
+
+.profile-hero-content {
+    padding: 15px 0;
+}
+
+.profile-label,
+.section-label {
+    color: #b75a21;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+.profile-hero-content h1 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--brown);
+
+    font-size: clamp(34px, 4vw, 53px);
+    line-height: 1.2;
+
+    margin: 20px 0;
+}
+
+.profile-hero-content h1 span {
+    display: block;
+    color: var(--orange);
+}
+
+.profile-hero-content p {
+    max-width: 530px;
+
+    color: #765e4d;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+    margin-bottom: 27px;
+}
+
+.profile-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 14px 25px;
+
+    background: linear-gradient(
+        110deg,
+        #bd5b20,
+        #df762c
+    );
+
+    color: white;
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    box-shadow: 0 5px 15px #a64d1825;
+
+    transition: .3s;
+}
+
+.profile-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px #a64d1835;
+}
+
+
+/* HERO IMAGE */
+
+.profile-hero-image {
+    height: 430px;
+
+    position: relative;
+
+    overflow: hidden;
+    border-radius: 20px;
+
+    box-shadow: 0 15px 35px #35190f25;
+}
+
+.profile-hero-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .6s;
+}
+
+.profile-hero-image:hover img {
+    transform: scale(1.05);
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    padding: 45px 25px 25px;
+
+    color: white;
+
+    background: linear-gradient(
+        transparent,
+        rgba(30, 12, 5, .85)
+    );
+}
+
+.image-caption span {
+    display: block;
+
+    font-size: 11px;
+    letter-spacing: 3px;
+
+    color: #f5b36b;
+    margin-bottom: 7px;
+}
+
+.image-caption strong {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+}
+
+
+/* ==========================================
+   STORY SECTION
+========================================== */
+
+.story-section {
+    display: grid;
+    grid-template-columns: .95fr 1.05fr;
+
+    align-items: center;
+    gap: 60px;
+
+    padding: 85px 7%;
+
+    background: #fffaf4;
+}
+
+.story-image {
+    height: 430px;
+
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.story-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: .5s;
+}
+
+.story-image:hover img {
+    transform: scale(1.05);
+}
+
+.story-content h2 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--brown);
+
+    font-size: 34px;
+    line-height: 1.3;
+
+    margin: 17px 0;
+}
+
+.story-content > p {
+    color: #765e4d;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    margin-bottom: 15px;
+}
+
+
+/* DETAIL CERITA */
+
+.story-details {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 45px;
+
+    margin-top: 30px;
+    padding-top: 23px;
+
+    border-top: 1px solid #ead8c5;
+}
+
+.story-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.story-details span {
+    color: var(--orange);
+
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.story-details small {
+    color: #907a69;
+    font-size: 12px;
+}
+
+
+/* ==========================================
+   IDENTITAS KEDAI
+========================================== */
+
+.identity-section {
+    padding: 85px 6%;
+    max-width: 1450px;
+    margin: auto;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--brown);
+
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #806b5b;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* GRID IDENTITAS */
+
+.identity-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.identity-card {
+    text-align: center;
+
+    background: var(--white);
+
+    padding: 30px 18px;
+
+    border: 1px solid #f0decc;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 17px #4824160d;
+
+    transition: .3s;
+}
+
+.identity-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 25px #48241618;
+}
+
+.identity-icon {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 57px;
+    height: 57px;
+
+    margin: 0 auto 17px;
+
+    background: #f8e5d2;
+
+    border-radius: 50%;
+
+    color: var(--orange);
+    font-size: 25px;
+}
+
+.identity-card h3 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--brown);
+
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.identity-card p {
+    color: #806b5b;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* ==========================================
+   VISI DAN MISI
+========================================== */
+
+.vision-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 55px;
+
+    align-items: center;
+
+    padding: 85px 7%;
+
+    background: #fffaf4;
+}
+
+.vision-image {
+    height: 440px;
+
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.vision-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.vision-content h2 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--brown);
+
+    font-size: 36px;
+    margin: 12px 0 25px;
+}
+
+.vision-item {
+    margin-bottom: 25px;
+}
+
+.vision-item h3 {
+    color: var(--orange);
+
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+
+    margin-bottom: 10px;
+}
+
+.vision-item p,
+.vision-item li {
+    color: #765e4d;
+
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.vision-item ul {
+    padding-left: 20px;
+}
+
+.vision-item li {
+    margin-bottom: 8px;
+}
+
+
+/* ==========================================
+   KEUNGGULAN KEDAI
+========================================== */
+
+.advantages-section {
+    max-width: 1450px;
+    margin: auto;
+
+    padding: 85px 6%;
+}
+
+.advantages-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.advantage-card {
+    background: var(--white);
+
+    border: 1px solid #f0decc;
+    border-radius: 15px;
+
+    padding: 28px 20px;
+
+    text-align: center;
+
+    transition: .3s;
+}
+
+.advantage-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #48241618;
+}
+
+.advantage-card > span {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 55px;
+    height: 55px;
+
+    background: #f8e5d2;
+
+    border-radius: 50%;
+
+    color: var(--orange);
+    font-size: 25px;
+
+    margin: 0 auto 17px;
+}
+
+.advantage-card h3 {
+    font-family: 'Playfair Display', serif;
+
+    color: var(--brown);
+
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.advantage-card p {
+    color: #806b5b;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* ==========================================
+   PENUTUP / CTA
+========================================== */
+
+.profile-cta {
+    text-align: center;
+
+    padding: 75px 20px;
+
+    background:
+        linear-gradient(
+            120deg,
+            #35190f,
+            #69351d
+        );
+
+    color: white;
+}
+
+.profile-cta > span {
+    color: #f5b36b;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 3px;
+}
+
+.profile-cta h2 {
+    font-family: 'Playfair Display', serif;
+
+    max-width: 700px;
+    margin: 18px auto;
+
+    font-size: 36px;
+    line-height: 1.35;
+}
+
+.profile-cta p {
+    color: #eddbcb;
+
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* ==========================================
+   RESPONSIVE TABLET
+========================================== */
+
+@media(max-width: 1050px) {
+
+    .identity-grid,
+    .advantages-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profile-hero {
+        gap: 25px;
+    }
+
+    .story-section,
+    .vision-section {
+        gap: 35px;
+    }
+
+}
+
+
+/* ==========================================
+   RESPONSIVE MOBILE
+========================================== */
+
+@media(max-width: 750px) {
+
+    .profile-hero,
+    .story-section,
+    .vision-section {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-hero {
+        padding: 45px 5%;
+    }
+
+    .profile-hero-image {
+        height: 320px;
+    }
+
+    .story-section,
+    .vision-section {
+        padding: 55px 5%;
+    }
+
+    .story-image,
+    .vision-image {
+        height: 300px;
+    }
+
+    .story-content h2,
+    .vision-content h2 {
+        font-size: 29px;
+    }
+
+    .identity-section,
+    .advantages-section {
+        padding: 60px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .profile-cta h2 {
+        font-size: 28px;
+    }
+
+}
+
+
+@media(max-width: 480px) {
+
+    .identity-grid,
+    .advantages-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .identity-card,
+    .advantage-card {
+        padding: 22px 12px;
+    }
+
+    .identity-card h3,
+    .advantage-card h3 {
+        font-size: 15px;
+    }
+
+    .identity-card p,
+    .advantage-card p {
+        font-size: 12px;
+    }
+
+    .profile-hero-content h1 {
+        font-size: 35px;
+    }
+
+    .profile-hero-image {
+        height: 260px;
+    }
+
+    .story-details {
+        gap: 25px;
+    }
+
+}

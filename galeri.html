@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri | Kedai Khas Palu</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="profil.css">
+    <link rel="stylesheet" href="galeri.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER: SAMA DENGAN HALAMAN SEBELUMNYA -->
+    <header class="header">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">♨</span>
+            <span>
+                <strong>KEDAI KHAS PALU</strong>
+                <small>Kuliner Khas Sulawesi Tengah</small>
+            </span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+        <nav id="navigation">
+            <a href="index.html">Beranda</a>
+            <a href="menu.html">Menu</a>
+            <a href="profil.html">Profil</a>
+            <a href="galeri.html" class="active">Galeri</a>
+            <a href="video.html">Video</a>
+            <a href="lokasi.html">Lokasi</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+
+        <button class="cart-button" id="openCart">
+            🛒 <span id="cartCount">0</span>
+        </button>
+    </header>
+
+
+    <!-- HERO GALERI -->
+    <section class="gallery-hero">
+        <div class="gallery-hero-content">
+            <span class="gallery-label">GALERI KEDAI</span>
+            <h1>Kenali Suasana<br><span>Kedai Khas Palu</span></h1>
+            <p>
+                Lihat lebih dekat suasana, tempat, dan fasilitas
+                yang menjadi bagian dari pengalaman berkunjung
+                ke Kedai Khas Palu.
+            </p>
+
+            <a href="#galeri-konten" class="gallery-hero-button">
+                Jelajahi Galeri <span>↓</span>
+            </a>
+        </div>
+    </section>
+
+
+    <!-- GALERI DOKUMENTASI -->
+    <main class="gallery-section" id="galeri-konten">
+
+        <div class="gallery-heading">
+            <span class="section-label">DOKUMENTASI KEDAI</span>
+            <h2>Suasana Kedai Kami</h2>
+            <p>
+                Dokumentasi tempat dan lingkungan Kedai Khas Palu
+                yang dapat kamu lihat sebelum berkunjung.
+            </p>
+        </div>
+
+        <div class="gallery-filter">
+            <button class="gallery-filter-btn active" data-filter="semua">
+                Semua Foto
+            </button>
+            <button class="gallery-filter-btn" data-filter="eksterior">
+                Eksterior
+            </button>
+            <button class="gallery-filter-btn" data-filter="interior">
+                Interior
+            </button>
+            <button class="gallery-filter-btn" data-filter="suasana">
+                Suasana
+            </button>
+        </div>
+
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card" data-category="eksterior">
+                <img src="kedai.png"
+                     alt="Tampak depan Kedai Khas Palu">
+                <div class="gallery-overlay">
+                    <span>EKSTERIOR</span>
+                    <h3>Tampak Depan Kedai</h3>
+                    <button class="view-image" aria-label="Lihat gambar">↗</button>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="interior">
+                <img src="interior.png"
+                     alt="Bagian dalam Kedai Khas Palu">
+                <div class="gallery-overlay">
+                    <span>INTERIOR</span>
+                    <h3>Interior Kedai</h3>
+                    <button class="view-image" aria-label="Lihat gambar">↗</button>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="suasana">
+                <img src="suasana kedai.png"
+                     alt="Suasana Kedai Khas Palu">
+                <div class="gallery-overlay">
+                    <span>SUASANA</span>
+                    <h3>Suasana Kedai</h3>
+                    <button class="view-image" aria-label="Lihat gambar">↗</button>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="interior">
+                <img src="area makan.png"
+                     alt="Area makan Kedai Khas Palu">
+                <div class="gallery-overlay">
+                    <span>INTERIOR</span>
+                    <h3>Area Makan</h3>
+                    <button class="view-image" aria-label="Lihat gambar">↗</button>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="interior">
+                <img src="fasilitas.png"
+                     alt="Fasilitas Kedai Khas Palu">
+                <div class="gallery-overlay">
+                    <span>INTERIOR</span>
+                    <h3>Fasilitas Kedai</h3>
+                    <button class="view-image" aria-label="Lihat gambar">↗</button>
+                </div>
+            </div>
+
+            <div class="gallery-card" data-category="suasana">
+                <img src="suasana malam.png"
+                     alt="Suasana Kedai Khas Palu pada malam hari">
+                <div class="gallery-overlay">
+                    <span>SUASANA</span>
+                    <h3>Suasana Malam</h3>
+                    <button class="view-image" aria-label="Lihat gambar">↗</button>
+                </div>
+            </div>
+
+        </div>
+
+    
+    </main>
+
+
+    <!-- LIGHTBOX -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="closeLightbox">&times;</button>
+        <button class="lightbox-prev" id="prevImage">&#10094;</button>
+        <img src="" alt="Foto galeri" id="lightboxImage">
+        <button class="lightbox-next" id="nextImage">&#10095;</button>
+    </div>
+
+
+    <!-- CART: STRUKTUR SAMA DENGAN HALAMAN MENU -->
+    <div class="cart-overlay" id="cartOverlay">
+        <div class="cart-panel">
+            <div class="cart-header">
+                <h2>Keranjang Pesanan</h2>
+                <button id="closeCart">&times;</button>
+            </div>
+
+            <div id="cartItems"></div>
+
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total</span>
+                    <strong id="cartTotal">Rp0</strong>
+                </div>
+
+                <input type="text" id="customerName"
+                       placeholder="Nama pemesan">
+
+                <textarea id="orderNote"
+                          placeholder="Catatan pesanan (opsional)"></textarea>
+
+                <select id="orderMethod">
+                    <option value="Ambil di kedai">Ambil di kedai</option>
+                    <option value="Makan di tempat">Makan di tempat</option>
+                </select>
+
+                <button id="checkout">Pesan melalui WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3>KEDAI KHAS PALU</h3>
+            <p>Menghadirkan cita rasa khas Sulawesi Tengah.</p>
+            <span>© 2026 Kedai Khas Palu. Semua Hak Dilindungi.</span>
+        </div>
+    </footer>
+
+    <script src="galeri.js"></script>
+</body>
+</html>

@@ -1,0 +1,463 @@
+
+/* ==============================
+   VIDEO HERO
+============================== */
+
+.video-hero {
+    min-height: 490px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 90px 8%;
+    color: #fffaf3;
+
+    background:
+        linear-gradient(
+            rgba(59, 36, 28, 0.88),
+            rgba(59, 36, 28, 0.93)
+        ),
+        url("assets/images/hero-video.jpg");
+
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+}
+
+.video-hero::before {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border: 1px solid rgba(232, 161, 91, 0.2);
+    border-radius: 50%;
+    top: -220px;
+    right: -100px;
+}
+
+.video-hero::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(232, 161, 91, 0.15);
+    border-radius: 50%;
+    bottom: -180px;
+    left: -80px;
+}
+
+.video-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+}
+
+.video-hero-label {
+    display: inline-block;
+    color: #e8a15b;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.video-hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.video-hero h1 span {
+    display: block;
+    color: #e8a15b;
+}
+
+.video-hero p {
+    max-width: 590px;
+    margin: 0 auto 30px;
+    color: #e9dcd2;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.video-hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px 25px;
+    background: #e8a15b;
+    color: #3b241c;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.video-hero-button:hover {
+    background: #fffaf3;
+    transform: translateY(-3px);
+}
+
+.play-icon {
+    font-size: 12px;
+}
+
+.hero-bottom-text {
+    position: absolute;
+    z-index: 2;
+    bottom: 25px;
+    left: 8%;
+    right: 8%;
+    display: flex;
+    justify-content: space-between;
+    color: #d2b6a2;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* ==============================
+   VIDEO INTRO
+============================== */
+
+.video-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    padding: 75px 8%;
+    background: #fffdf9;
+}
+
+.section-label {
+    display: inline-block;
+    color: #b97842;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 15px;
+}
+
+.video-intro h2,
+.main-video-heading h2,
+.other-video-heading h2,
+.video-cta h2 {
+    font-family: "Playfair Display", serif;
+    color: #3b241c;
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.25;
+}
+
+.video-intro h2 span,
+.video-cta h2 span {
+    color: #b97842;
+}
+
+.video-intro > p {
+    color: #81756d;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ==============================
+   MAIN VIDEO
+============================== */
+
+.main-video-section {
+    padding: 75px 8%;
+    background: #fbf8f3;
+}
+
+.main-video-heading {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 35px;
+}
+
+.main-video-heading h2 {
+    margin-bottom: 12px;
+}
+
+.main-video-heading p {
+    color: #81756d;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.main-video-card {
+    max-width: 1000px;
+    margin: auto;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(59, 36, 28, 0.08);
+}
+
+.main-video-player {
+    background: #211712;
+    aspect-ratio: 16 / 9;
+}
+
+.main-video-player video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.main-video-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 30px;
+}
+
+.video-category {
+    color: #b97842;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.main-video-info h3 {
+    font-family: "Playfair Display", serif;
+    color: #3b241c;
+    font-size: 24px;
+    margin: 8px 0;
+}
+
+.main-video-info p {
+    color: #81756d;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.video-number {
+    font-family: "Playfair Display", serif;
+    color: #eaded3;
+    font-size: 55px;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   VIDEO COLLECTION
+============================== */
+
+.other-video-section {
+    padding: 80px 8%;
+    background: #fffdf9;
+}
+
+.other-video-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+.other-video-heading h2 {
+    margin: 0;
+}
+
+.other-video-heading > p {
+    max-width: 350px;
+    color: #81756d;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.video-card {
+    background: #fbf8f3;
+    border-radius: 9px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(59, 36, 28, 0.09);
+}
+
+.video-thumbnail {
+    position: relative;
+    background: #211712;
+    aspect-ratio: 16 / 10;
+}
+
+.video-thumbnail video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.video-index {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    z-index: 2;
+    padding: 7px 11px;
+    border-radius: 3px;
+    background: #e8a15b;
+    color: #3b241c;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.video-card-info {
+    padding: 22px;
+}
+
+.video-card-info > span {
+    color: #b97842;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+}
+
+.video-card-info h3 {
+    font-family: "Playfair Display", serif;
+    color: #3b241c;
+    font-size: 20px;
+    margin: 9px 0;
+}
+
+.video-card-info p {
+    color: #81756d;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   CALL TO ACTION
+============================== */
+
+.video-cta {
+    padding: 80px 8%;
+    text-align: center;
+    background: #3b241c;
+    color: #fffaf3;
+}
+
+.video-cta h2 {
+    color: #fffaf3;
+    margin-bottom: 17px;
+}
+
+.video-cta h2 span {
+    display: block;
+    color: #e8a15b;
+}
+
+.video-cta p {
+    max-width: 570px;
+    margin: 0 auto 28px;
+    color: #e9dcd2;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.video-cta-button {
+    display: inline-block;
+    padding: 13px 24px;
+    background: #e8a15b;
+    color: #3b241c;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.video-cta-button:hover {
+    background: #fffaf3;
+    transform: translateY(-3px);
+}
+
+
+/* ==============================
+   RESPONSIVE
+============================== */
+
+@media (max-width: 900px) {
+    .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .video-intro {
+        gap: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .video-hero {
+        min-height: 430px;
+        padding: 75px 6%;
+    }
+
+    .video-hero h1 {
+        font-size: 39px;
+    }
+
+    .video-hero p {
+        font-size: 13px;
+    }
+
+    .hero-bottom-text {
+        left: 6%;
+        right: 6%;
+    }
+
+    .video-intro {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 55px 6%;
+    }
+
+    .main-video-section,
+    .other-video-section {
+        padding: 60px 6%;
+    }
+
+    .main-video-info {
+        padding: 20px;
+    }
+
+    .main-video-info h3 {
+        font-size: 20px;
+    }
+
+    .video-number {
+        font-size: 40px;
+    }
+
+    .other-video-heading {
+        display: block;
+    }
+
+    .other-video-heading > p {
+        margin-top: 15px;
+    }
+
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .video-cta {
+        padding: 65px 6%;
+    }
+}

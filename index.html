@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Khas Palu | Selamat Datang</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <a href="#beranda" class="logo">
+        <span class="logo-icon">♨</span>
+        <span>
+            <strong>KEDAI KHAS PALU</strong>
+            <small>Kuliner Khas Sulawesi Tengah</small>
+        </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle">☰</button>
+
+    <nav id="navigation">
+        <a href="#beranda" class="active">Beranda</a>
+        <a href="menu.html">Menu</a>
+        <a href="profil.html">Profil</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="video.html">Video</a>
+        <a href="lokasi.html">Lokasi</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+
+    <button class="cart-button" id="openCart" aria-label="Buka keranjang">
+        🛒
+        <span id="cartCount">0</span>
+    </button>
+</header>
+
+
+<!-- HALAMAN BERANDA / WELCOME PAGE -->
+<main>
+
+<section class="hero" id="beranda">
+
+    <div class="hero-content">
+
+        <span class="welcome-label">
+            ✦ SELAMAT DATANG DI ✦
+        </span>
+
+        <h1>
+            Kedai Khas Palu
+            <span>Cita Rasa Khas Palu,<br>
+            Kehangatan dalam Setiap Sajian.</span>
+        </h1>
+
+        <div class="title-line"></div>
+
+        <p>
+            Nikmati kelezatan kuliner khas Palu dengan
+            beragam pilihan hidangan istimewa.
+            Dari Kaledo, Binte, hingga Ayam Lalapan,
+            semuanya disajikan dengan cita rasa autentik.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="menu.html" class="btn-primary">
+                Jelajahi Menu <span>→</span>
+            </a>
+
+            <button class="btn-outline" id="heroOrder">
+                ☎ Pesan Sekarang
+            </button>
+        </div>
+
+    </div>
+
+
+    <!-- SLIDER FOTO MAKANAN -->
+    <div class="hero-image">
+
+        <div class="slide active"
+        style="background-image:url('kaledo.png')">
+        </div>
+
+        <div class="slide"
+        style="background-image:url('binte.png')">
+        </div>
+
+        <div class="image-overlay"></div>
+
+    </div>
+
+    <!-- TOMBOL SLIDER -->
+    <button class="slider-btn prev" id="prevSlide">‹</button>
+    <button class="slider-btn next" id="nextSlide">›</button>
+
+    <div class="slider-dots" id="sliderDots">
+        <button class="dot active" data-index="0"></button>
+        <button class="dot" data-index="1"></button>
+    </div>
+
+</section>
+
+
+<!-- KEUNGGULAN KEDAI -->
+<section class="features">
+
+    <div class="feature">
+        <span>♧</span>
+        <div>
+            <h3>Cita Rasa Autentik</h3>
+            <p>Resep khas Palu yang kaya rasa.</p>
+        </div>
+    </div>
+
+    <div class="feature">
+        <span>♙</span>
+        <div>
+            <h3>Bahan Berkualitas</h3>
+            <p>Selalu menggunakan bahan segar pilihan.</p>
+        </div>
+    </div>
+
+    <div class="feature">
+        <span>♨</span>
+        <div>
+            <h3>Menu Beragam</h3>
+            <p>Tersedia makanan dan minuman favorit.</p>
+        </div>
+    </div>
+
+    <div class="feature">
+        <span>♡</span>
+        <div>
+            <h3>Pelayanan Ramah</h3>
+            <p>Kenyamanan pelanggan adalah prioritas kami.</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- MENU FAVORIT -->
+<section class="favorite-menu" id="menu">
+
+    <div class="section-heading">
+        <span>MENU PILIHAN</span>
+        <h2>Menu Favorit Kami</h2>
+        <p>Nikmati hidangan pilihan dari Kedai Khas Palu.</p>
+    </div>
+
+    <div class="menu-container">
+
+        <article class="menu-card">
+            <img src="kaledo.png" alt="Kaledo">
+            <div class="menu-info">
+                <h3>Kaledo</h3>
+                <p>Hidangan khas Palu dengan kuah kaya rempah.</p>
+                <div class="menu-bottom">
+                    <strong>Rp45.000</strong>
+                    <button onclick="addToCart(1)">+ Keranjang</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <img src="binte.png" alt="Binte">
+            <div class="menu-info">
+                <h3>Binte</h3>
+                <p>Sup jagung khas Palu dengan rasa gurih.</p>
+                <div class="menu-bottom">
+                    <strong>Rp10.000</strong>
+                    <button onclick="addToCart(2)">+ Keranjang</button>
+                </div>
+            </div>
+        </article>
+
+        <article class="menu-card">
+            <img src="lalapan.png" alt="Ayam Lalapan">
+            <div class="menu-info">
+                <h3>Ayam Lalapan</h3>
+                <p>Ayam goreng dengan lalapan dan sambal.</p>
+                <div class="menu-bottom">
+                    <strong>Rp25.000</strong>
+                    <button onclick="addToCart(3)">+ Keranjang</button>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- KERANJANG BELANJA -->
+<div class="cart-overlay" id="cartOverlay">
+
+    <div class="cart-panel">
+
+        <div class="cart-header">
+            <h2>🛒 Keranjang Pesanan</h2>
+            <button id="closeCart">✕</button>
+        </div>
+
+        <div id="cartItems" class="cart-items">
+            <p class="empty-cart">Keranjang masih kosong.</p>
+        </div>
+
+        <div class="cart-footer">
+
+            <div class="total-row">
+                <strong>Total Pesanan</strong>
+                <strong id="cartTotal">Rp0</strong>
+            </div>
+
+            <label for="customerName">Nama Pemesan</label>
+            <input type="text" id="customerName" placeholder="Masukkan nama Anda">
+
+            <label for="orderNote">Catatan Pesanan</label>
+            <textarea id="orderNote" placeholder="Contoh: Tidak pedas, sambal dipisah"></textarea>
+
+            <label for="orderMethod">Metode Pesanan</label>
+            <select id="orderMethod">
+                <option value="Ambil di tempat">Ambil di tempat</option>
+                <option value="Diantar">Diantar</option>
+            </select>
+
+            <button class="checkout-button" id="checkout">
+                ☎ Pesan via WhatsApp
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<footer>
+    <p>© 2026 Kedai Khas Palu. Cita Rasa Khas Sulawesi Tengah.</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
