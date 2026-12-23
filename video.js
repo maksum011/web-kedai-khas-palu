@@ -29,3 +29,32 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 });
+// AUTO PLAY DAN PAUSE VIDEO UTAMA SAAT SCROLL
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const mainVideo = document.getElementById("mainFeaturedVideo");
+
+    if (!mainVideo) return;
+
+    const observer = new IntersectionObserver((entries) => {
+
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+                mainVideo.play().catch(error => {
+                    console.log("Autoplay gagal:", error);
+                });
+            } else {
+                mainVideo.pause();
+            }
+
+        });
+
+    }, {
+        threshold: 0.5
+    });
+
+    observer.observe(mainVideo);
+
+});

@@ -15,18 +15,22 @@
 
 html {
     scroll-behavior: smooth;
+    min-width: 1200px;
 }
 
 body {
     font-family: 'DM Sans', sans-serif;
     background: var(--cream);
     color: #28170f;
+    min-width: 1200px;
+    overflow-x: auto;
 }
 
 /* HEADER */
 
 .header {
     height: 90px;
+    min-width: 1200px;
     background: linear-gradient(100deg, #32170e, #492416);
     display: flex;
     align-items: center;
@@ -112,6 +116,7 @@ body {
 /* HERO / WELCOME */
 
 .hero {
+    min-width: 1200px;
     min-height: 620px;
     display: flex;
     align-items: center;
@@ -341,6 +346,7 @@ body {
 /* MENU FAVORIT */
 
 .favorite-menu {
+    min-width: 1200px;
     padding: 100px 8%;
     background: #fff2e4;
 }
@@ -460,8 +466,12 @@ body {
 }
 
 @keyframes slideIn {
-    from { transform: translateX(100%); }
-    to { transform: translateX(0); }
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+    }
 }
 
 .cart-header {
@@ -595,6 +605,7 @@ body {
 /* FOOTER */
 
 footer {
+    min-width: 1200px;
     padding: 25px;
     text-align: center;
     background: #35190f;
@@ -602,197 +613,23 @@ footer {
     font-size: 13px;
 }
 
-/* RESPONSIVE */
+/* DESKTOP LAYOUT - SEMUA PERANGKAT */
 
-@media (max-width: 1100px) {
-    .header {
-        padding: 0 3%;
-    }
+/* Tampilan desktop tetap dipertahankan.
+   Tidak ada perubahan layout khusus untuk layar HP. */
 
-    .header nav {
-        gap: 18px;
-    }
-
-    .logo strong {
-        font-size: 19px;
-    }
-
-    .hero-content {
-        padding-left: 7%;
-        width: 52%;
-    }
-
-    .features {
-        width: 94%;
-    }
-
-    .feature {
-        gap: 8px;
-    }
+.menu-toggle {
+    display: none;
 }
 
-@media (max-width: 800px) {
-    .header {
-        height: 75px;
-    }
-
-    .logo strong {
-        font-size: 17px;
-    }
-
-    .logo small {
-        font-size: 10px;
-    }
-
-    .logo-icon {
-        font-size: 35px;
-    }
-
-    .menu-toggle {
-        display: block;
-        background: none;
-        color: white;
-        border: none;
-        font-size: 25px;
-        cursor: pointer;
-        margin-left: auto;
-    }
-
-    .header nav {
-        display: none;
-        position: absolute;
-        top: 75px;
-        left: 0;
-        right: 0;
-        background: #35190f;
-        padding: 15px 25px;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 5px;
-    }
-
-    .header nav.open {
-        display: flex;
-    }
-
-    .header nav a {
-        padding: 12px 0;
-    }
-
-    .hero {
-        min-height: 760px;
-        display: block;
-    }
-
-    .hero-content {
-        width: 100%;
-        padding: 45px 25px 290px;
-    }
-
-    .hero h1 {
-        font-size: 42px;
-    }
-
-    .hero-content p {
-        font-size: 15px;
-    }
-
-    .hero-image {
-        inset: 43% 0 0;
-    }
-
-    .image-overlay {
-        background: linear-gradient(
-            180deg,
-            #35190f 0%,
-            transparent 65%
-        );
-    }
-
-    .slider-btn {
-        top: 72%;
-    }
-
-    .features {
-        grid-template-columns: repeat(2, 1fr);
-        padding: 15px;
-        border-radius: 23px;
-    }
-
-    .feature {
-        justify-content: flex-start;
-        border-right: none;
-        border-bottom: 1px solid #e6cbb2;
-        padding: 15px 8px;
-    }
-
-    .feature:nth-child(odd) {
-        border-right: 1px solid #e6cbb2;
-    }
-
-    .feature:nth-last-child(-n+2) {
-        border-bottom: none;
-    }
-
-    .feature > span {
-        font-size: 32px;
-    }
-
-    .feature h3 {
-        font-size: 12px;
-    }
-
-    .feature p {
-        font-size: 11px;
-    }
-
-    .menu-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
+.header nav {
+    display: flex;
 }
 
-@media (max-width: 520px) {
-    .hero h1 {
-        font-size: 36px;
-    }
+.features {
+    grid-template-columns: repeat(4, 1fr);
+}
 
-    .hero-content {
-        padding-left: 20px;
-        padding-right: 20px;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .btn-primary,
-    .btn-outline {
-        width: 100%;
-        justify-content: center;
-    }
-
-    .features {
-        width: 95%;
-    }
-
-    .feature {
-        gap: 6px;
-    }
-
-    .feature > span {
-        font-size: 26px;
-    }
-
-    .menu-container {
-        grid-template-columns: 1fr;
-    }
-
-    .section-heading h2 {
-        font-size: 30px;
-    }
-
-    .favorite-menu {
-        padding: 65px 6%;
-    }
+.menu-container {
+    grid-template-columns: repeat(3, 1fr);
 }
